@@ -12,9 +12,6 @@ require('zigdown').setup({ format_width = 100 })
 --   to_clipboard = true,
 -- }
 
--- Terminal filetype (renders most ANSI escape codes)
-require('terminal').setup()
-
 -- Proper viewing of log files with ANSI escape codes
 local function ANSIEscapeLogFile()
   vim.cmd([[

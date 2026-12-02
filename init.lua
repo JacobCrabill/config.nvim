@@ -135,7 +135,6 @@ require('lazy').setup({
   'Decodetalkers/neocmakelsp', -- CMake LSP
   'python-lsp/python-lsp-server',
   'tikhomirov/vim-glsl', -- OpenGL syntax
-  'norcalli/nvim-terminal.lua', -- "Terminal" filetype
 
   -- TypeScript (ugh) support (FoxGlove)
   -- {
