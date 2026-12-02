@@ -129,11 +129,11 @@ vim.keymap.set('t', '<A-T>',      [[<C-\><C-n>:FloatermPrev<cr>]],   { noremap =
 vim.keymap.set('t', '<C-x><C-t>', [[<C-\><C-n>:FloatermNew<cr>]],    { noremap = true })
 --------------------------------------------------------------------------------
 
--- Kitty Window Navigation -----------------------------------------------------
--- Extends Vim window navigation seamlessly with the Kitty terminal ------------
-vim.g.kitty_navigator_no_mappings = 1
-vim.keymap.set('n', '<C-w>h', [[:KittyNavigateLeft<cr>]],  { silent = true })
-vim.keymap.set('n', '<C-w>j', [[:KittyNavigateDown<cr>]],  { silent = true })
-vim.keymap.set('n', '<C-w>k', [[:KittyNavigateUp<cr>]],    { silent = true })
-vim.keymap.set('n', '<C-w>l', [[:KittyNavigateRight<cr>]], { silent = true })
---------------------------------------------------------------------------------
+-- -- Kitty Window Navigation -----------------------------------------------------
+-- -- Extends Vim window navigation seamlessly with the Kitty terminal ------------
+-- vim.g.kitty_navigator_no_mappings = 1
+-- vim.keymap.set('n', '<C-w>h', [[:KittyNavigateLeft<cr>]],  { silent = true })
+-- vim.keymap.set('n', '<C-w>j', [[:KittyNavigateDown<cr>]],  { silent = true })
+-- vim.keymap.set('n', '<C-w>k', [[:KittyNavigateUp<cr>]],    { silent = true })
+-- vim.keymap.set('n', '<C-w>l', [[:KittyNavigateRight<cr>]], { silent = true })
+-- --------------------------------------------------------------------------------

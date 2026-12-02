@@ -68,10 +68,10 @@ require('lazy').setup({
   'nvim-tree/nvim-tree.lua',
 
   -- Integration with Kitty for window navigation
-  {
-    'knubie/vim-kitty-navigator',
-    build = 'cp ./*.py ~/.config/kitty/',
-  },
+  -- {
+  --   'knubie/vim-kitty-navigator',
+  --   build = 'cp ./*.py ~/.config/kitty/',
+  -- },
 
   -- ==== Style Customization ======================================
   -- Color Schemes
